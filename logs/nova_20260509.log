@@ -1,0 +1,448 @@
+11:47:28 | nova     | INFO    | Starting Nova AI v1.0.0
+11:47:29 | nova     | INFO    | TTS engine initialized
+11:47:29 | nova     | WARNING | Microphone not available: Could not find PyAudio; check installation
+11:47:29 | nova     | INFO    | No OpenAI API key — running in offline mode
+11:47:32 | nova     | INFO    | Nova AI ready
+11:47:49 | nova     | INFO    | User: what time is it
+11:47:49 | nova     | INFO    | Command result: ⏰ The current time is **11:47 AM**.
+11:47:58 | nova     | INFO    | User: help
+11:47:58 | nova     | INFO    | AI: Here's what I can do:
+
+🚀 **Open apps** — "open chrome", "open notepad"
+🔍 **Web search** — "search Python tutorials"
+🔊 **Volume** — "volume up", "volume down", "mute"
+📸 **Screenshot** — "take a screenshot"
+💻 **System info** — "system status", "battery"
+⏰ **Time/Date** — "what time is it?"
+📁 **Files** — "list files in Documents"
+
+Just speak or type your command!
+11:48:14 | nova     | INFO    | User: list files
+11:48:14 | nova     | INFO    | Command result: 📁 **Contents of C:\Users\Faster\Desktop**
+
+📂 java fx pro
+📂 Testing Tools
+📄 Angel One.lnk  (3.0 KB)
+📄 Antigravity.lnk  (1.4 KB)
+📄 desktop.ini  (282 B)
+📄 Git CMD.lnk  (1.5 KB)
+📄 MongoDB Compass.lnk  (2.3 KB)
+📄 Node.js.lnk  (1.4 KB)
+📄 Postman.lnk  (2.1 KB)
+📄 TradingView.lnk  (1.4 KB)
+📄 Visual Studio Code.lnk  (1.4 KB)
+11:48:20 | nova     | INFO    | User: system status
+11:48:21 | nova     | INFO    | Command result: 💻 **System Status**
+
+**CPU**  ██░░░░░░░░  20.8%
+**RAM**  █████░░░░░  54.6%  (7.0 / 13.0 GB)
+**Disk** █████████░  90.0%  (98 / 109 GB)
+11:57:33 | nova     | INFO    | Starting Nova AI v1.0.0
+11:57:33 | nova     | INFO    | TTS engine initialized
+11:57:33 | nova     | INFO    | Microphone ready: Microphone Array (Realtek(R) Au
+11:57:33 | nova     | INFO    | Loaded 2 memory entries
+11:57:33 | nova     | INFO    | No OpenAI API key — running in offline mode
+11:57:34 | nova     | INFO    | Nova AI ready
+11:57:55 | nova     | INFO    | User: open chrome
+11:57:55 | nova     | INFO    | Launched chrome (chrome.exe)
+11:57:55 | nova     | INFO    | Command result: 🚀 Opening **chrome**…
+11:58:17 | nova     | INFO    | User: help
+11:58:17 | nova     | INFO    | AI: Here's what I can do:
+
+🚀 **Open apps** — "open chrome", "open notepad"
+🔍 **Web search** — "search Python tutorials"
+🔊 **Volume** — "volume up", "volume down", "mute"
+📸 **Screenshot** — "take a screenshot"
+💻 **System info** — "system status", "battery"
+⏰ **Time/Date** — "what time is it?"
+📁 **Files** — "list files in Documents"
+
+Just speak or type your command!
+11:58:32 | nova     | INFO    | User: help
+11:58:32 | nova     | INFO    | AI: Here's what I can do:
+
+🚀 **Open apps** — "open chrome", "open notepad"
+🔍 **Web search** — "search Python tutorials"
+🔊 **Volume** — "volume up", "volume down", "mute"
+📸 **Screenshot** — "take a screenshot"
+💻 **System info** — "system status", "battery"
+⏰ **Time/Date** — "what time is it?"
+📁 **Files** — "list files in Documents"
+
+Just speak or type your command!
+12:01:37 | nova     | INFO    | Launched chrome (chrome.exe)
+12:01:38 | nova     | INFO    | Screenshot saved: C:\Users\Faster\Pictures\Nova_Screenshots\screenshot_20260509_120138.png
+12:01:38 | nova     | INFO    | Web search: python
+12:01:38 | nova     | INFO    | Loaded 6 memory entries
+12:01:38 | nova     | INFO    | No OpenAI API key — running in offline mode
+12:01:39 | nova     | INFO    | TTS engine initialized
+12:01:39 | nova     | INFO    | Microphone ready: Microphone Array (Realtek(R) Au
+12:01:58 | nova     | INFO    | Launched chrome (chrome.exe)
+12:01:59 | nova     | INFO    | Screenshot saved: C:\Users\Faster\Pictures\Nova_Screenshots\screenshot_20260509_120159.png
+12:01:59 | nova     | INFO    | Web search: python
+12:01:59 | nova     | INFO    | Loaded 6 memory entries
+12:01:59 | nova     | INFO    | No OpenAI API key — running in offline mode
+12:02:00 | nova     | INFO    | TTS engine initialized
+12:02:00 | nova     | INFO    | Microphone ready: Microphone Array (Realtek(R) Au
+12:05:03 | nova     | INFO    | User: help
+12:05:03 | nova     | INFO    | AI: Here's what I can do:
+
+🚀 **Open apps** — "open chrome", "open notepad"
+🔍 **Web search** — "search Python tutorials"
+🔊 **Volume** — "volume up", "volume down", "mute"
+📸 **Screenshot** — "take a screenshot"
+💻 **System info** — "system status", "battery"
+⏰ **Time/Date** — "what time is it?"
+📁 **Files** — "list files in Documents"
+
+Just speak or type your command!
+12:05:04 | nova     | INFO    | User: help
+12:05:04 | nova     | INFO    | AI: Here's what I can do:
+
+🚀 **Open apps** — "open chrome", "open notepad"
+🔍 **Web search** — "search Python tutorials"
+🔊 **Volume** — "volume up", "volume down", "mute"
+📸 **Screenshot** — "take a screenshot"
+💻 **System info** — "system status", "battery"
+⏰ **Time/Date** — "what time is it?"
+📁 **Files** — "list files in Documents"
+
+Just speak or type your command!
+12:05:14 | nova     | INFO    | User: help
+12:05:14 | nova     | INFO    | AI: Here's what I can do:
+
+🚀 **Open apps** — "open chrome", "open notepad"
+🔍 **Web search** — "search Python tutorials"
+🔊 **Volume** — "volume up", "volume down", "mute"
+📸 **Screenshot** — "take a screenshot"
+💻 **System info** — "system status", "battery"
+⏰ **Time/Date** — "what time is it?"
+📁 **Files** — "list files in Documents"
+
+Just speak or type your command!
+12:05:15 | nova     | INFO    | User: help
+12:05:15 | nova     | INFO    | AI: Here's what I can do:
+
+🚀 **Open apps** — "open chrome", "open notepad"
+🔍 **Web search** — "search Python tutorials"
+🔊 **Volume** — "volume up", "volume down", "mute"
+📸 **Screenshot** — "take a screenshot"
+💻 **System info** — "system status", "battery"
+⏰ **Time/Date** — "what time is it?"
+📁 **Files** — "list files in Documents"
+
+Just speak or type your command!
+12:05:24 | nova     | INFO    | User: help
+12:05:24 | nova     | INFO    | AI: Here's what I can do:
+
+🚀 **Open apps** — "open chrome", "open notepad"
+🔍 **Web search** — "search Python tutorials"
+🔊 **Volume** — "volume up", "volume down", "mute"
+📸 **Screenshot** — "take a screenshot"
+💻 **System info** — "system status", "battery"
+⏰ **Time/Date** — "what time is it?"
+📁 **Files** — "list files in Documents"
+
+Just speak or type your command!
+12:05:24 | nova     | INFO    | User: help
+12:05:24 | nova     | INFO    | AI: Here's what I can do:
+
+🚀 **Open apps** — "open chrome", "open notepad"
+🔍 **Web search** — "search Python tutorials"
+🔊 **Volume** — "volume up", "volume down", "mute"
+📸 **Screenshot** — "take a screenshot"
+💻 **System info** — "system status", "battery"
+⏰ **Time/Date** — "what time is it?"
+📁 **Files** — "list files in Documents"
+
+Just speak or type your command!
+12:05:28 | nova     | INFO    | User: help
+12:05:28 | nova     | INFO    | AI: Here's what I can do:
+
+🚀 **Open apps** — "open chrome", "open notepad"
+🔍 **Web search** — "search Python tutorials"
+🔊 **Volume** — "volume up", "volume down", "mute"
+📸 **Screenshot** — "take a screenshot"
+💻 **System info** — "system status", "battery"
+⏰ **Time/Date** — "what time is it?"
+📁 **Files** — "list files in Documents"
+
+Just speak or type your command!
+12:05:28 | nova     | INFO    | User: help
+12:05:28 | nova     | INFO    | AI: Here's what I can do:
+
+🚀 **Open apps** — "open chrome", "open notepad"
+🔍 **Web search** — "search Python tutorials"
+🔊 **Volume** — "volume up", "volume down", "mute"
+📸 **Screenshot** — "take a screenshot"
+💻 **System info** — "system status", "battery"
+⏰ **Time/Date** — "what time is it?"
+📁 **Files** — "list files in Documents"
+
+Just speak or type your command!
+12:08:46 | nova     | INFO    | Starting Nova AI v1.0.0
+12:08:46 | nova     | INFO    | TTS engine initialized
+12:08:46 | nova     | INFO    | Microphone ready: Microphone Array (Realtek(R) Au
+12:08:46 | nova     | INFO    | Loaded 22 memory entries
+12:08:46 | nova     | INFO    | No OpenAI API key — running in offline mode
+12:08:47 | nova     | INFO    | Nova AI ready
+12:09:18 | nova     | INFO    | User: open chrome
+12:09:18 | nova     | INFO    | Launched chrome (chrome.exe)
+12:09:18 | nova     | INFO    | Command result: 🚀 Opening **chrome**…
+12:09:33 | nova     | INFO    | Listening for speech...
+12:09:44 | nova     | WARNING | Speech error: Could not understand the audio.
+12:10:13 | nova     | INFO    | User: open angel one
+12:10:13 | nova     | INFO    | Launched angel one (angel one)
+12:10:13 | nova     | INFO    | Command result: 🚀 Opening **angel one**…
+12:12:22 | nova     | INFO    | Starting Nova AI v1.0.0
+12:12:23 | nova     | INFO    | TTS engine initialized
+12:12:23 | nova     | INFO    | Microphone ready: Microphone Array (Realtek(R) Au
+12:12:23 | nova     | INFO    | Loaded 22 memory entries
+12:12:23 | nova     | INFO    | No OpenAI API key — running in offline mode
+12:12:23 | nova     | INFO    | Nova AI ready
+12:12:32 | nova     | INFO    | User: open chrome
+12:12:32 | nova     | INFO    | Launched chrome (chrome.exe)
+12:12:32 | nova     | INFO    | Command result: 🚀 Opening **chrome**…
+12:13:01 | nova     | INFO    | User: open whatasapp
+12:13:01 | nova     | INFO    | Launched whatasapp (whatasapp)
+12:13:01 | nova     | INFO    | Command result: 🚀 Opening **whatasapp**…
+12:14:36 | nova     | INFO    | Starting Nova AI v1.0.0
+12:14:37 | nova     | INFO    | TTS engine initialized
+12:14:37 | nova     | INFO    | Microphone ready: Microphone Array (Realtek(R) Au
+12:14:37 | nova     | INFO    | Loaded 22 memory entries
+12:14:37 | nova     | INFO    | No OpenAI API key — running in offline mode
+12:14:37 | nova     | INFO    | Nova AI ready
+12:15:00 | nova     | INFO    | User: open whatsapp
+12:15:00 | nova     | INFO    | Launched whatsapp (whatsapp:)
+12:15:00 | nova     | INFO    | Command result: 🚀 Opening **whatsapp**…
+12:15:47 | nova     | INFO    | User: open youtube in chrome
+12:15:47 | nova     | INFO    | Launched youtube in chrome (youtube in chrome)
+12:15:47 | nova     | INFO    | Command result: 🚀 Opening **youtube in chrome**…
+12:15:59 | nova     | INFO    | User: open chrome
+12:15:59 | nova     | INFO    | Launched chrome (chrome.exe)
+12:15:59 | nova     | INFO    | Command result: 🚀 Opening **chrome**…
+12:16:31 | nova     | INFO    | User: write a python code
+12:16:31 | nova     | INFO    | AI: I heard: "write a python code"
+
+I'm currently in offline mode with basic command support. Set your OPENAI_API_KEY environment variable for full conversational AI capabilities.
+
+Type "help" to see what I can do!
+12:20:01 | nova     | INFO    | Starting Nova AI v1.0.0
+12:20:01 | nova     | INFO    | TTS engine initialized
+12:20:01 | nova     | INFO    | Microphone ready: Microphone Array (Realtek(R) Au
+12:20:01 | nova     | INFO    | Loaded 24 memory entries
+12:20:01 | nova     | INFO    | No OpenAI API key — running in offline mode
+12:20:02 | nova     | INFO    | Nova AI ready
+12:20:31 | nova     | INFO    | User: search ipl
+12:20:31 | nova     | INFO    | Web search: ipl
+12:20:31 | nova     | INFO    | Command result: 🔍 Searching Google for **"ipl"**…
+12:20:59 | nova     | INFO    | User: write a python code
+12:20:59 | nova     | INFO    | AI: I heard: "write a python code"
+
+I'm currently in offline mode with basic command support. Set your OPENAI_API_KEY environment variable for full conversational AI capabilities.
+
+Type "help" to see what I can do!
+12:21:15 | nova     | INFO    | User: open youtube
+12:21:15 | nova     | INFO    | Scanning Start Menu for youtube...
+12:21:15 | nova     | INFO    | Command result: 🚀 Opening **youtube**…
+12:21:47 | nova     | INFO    | User: open youtubee on chrome
+12:21:47 | nova     | INFO    | Scanning Start Menu for youtubee on chrome...
+12:21:47 | nova     | INFO    | Command result: 🚀 Opening **youtubee on chrome**…
+12:23:22 | nova     | INFO    | Starting Nova AI v1.0.0
+12:23:23 | nova     | INFO    | TTS engine initialized
+12:23:23 | nova     | INFO    | Microphone ready: Microphone Array (Realtek(R) Au
+12:23:23 | nova     | INFO    | Loaded 26 memory entries
+12:23:23 | nova     | INFO    | No OpenAI API key — running in offline mode
+12:23:23 | nova     | INFO    | Nova AI ready
+12:23:42 | nova     | INFO    | User: open chatgpt
+12:23:42 | nova     | INFO    | Opened URL: https://chat.openai.com
+12:23:42 | nova     | INFO    | Command result: 🌐 Opening **https://chat.openai.com** in your browser…
+12:23:59 | nova     | INFO    | User: oen youtube
+12:23:59 | nova     | INFO    | AI: I heard: "oen youtube"
+
+I'm currently in offline mode with basic command support. Set your OPENAI_API_KEY environment variable for full conversational AI capabilities.
+
+Type "help" to see what I can do!
+12:24:13 | nova     | INFO    | User: open gmsil
+12:24:13 | nova     | INFO    | Scanning Start Menu for gmsil...
+12:24:14 | nova     | INFO    | Command result: 🚀 Opening **gmsil**…
+12:24:24 | nova     | INFO    | User: open gmail
+12:24:24 | nova     | INFO    | Opened URL: https://gmail.com
+12:24:24 | nova     | INFO    | Command result: 🌐 Opening **https://gmail.com** in your browser…
+12:24:46 | nova     | INFO    | User: open youtube
+12:24:47 | nova     | INFO    | Opened URL: https://youtube.com
+12:24:47 | nova     | INFO    | Command result: 🌐 Opening **https://youtube.com** in your browser…
+12:25:19 | nova     | INFO    | User: open whatsapp
+12:25:19 | nova     | INFO    | Opened URL: https://web.whatsapp.com
+12:25:19 | nova     | INFO    | Command result: 🌐 Opening **https://web.whatsapp.com** in your browser…
+12:25:44 | nova     | INFO    | User: open vs code
+12:25:44 | nova     | INFO    | Launched vs code (code)
+12:25:44 | nova     | INFO    | Command result: 🚀 Opening **vs code**…
+12:26:05 | nova     | INFO    | User: open file manager
+12:26:05 | nova     | INFO    | Scanning Start Menu for file manager...
+12:26:05 | nova     | INFO    | Command result: 🚀 Opening **file manager**…
+12:27:52 | nova     | INFO    | Starting Nova AI v1.0.0
+12:27:53 | nova     | INFO    | TTS engine initialized
+12:27:53 | nova     | INFO    | Microphone ready: Microphone Array (Realtek(R) Au
+12:27:53 | nova     | INFO    | Loaded 28 memory entries
+12:27:53 | nova     | INFO    | No OpenAI API key — running in offline mode
+12:27:58 | nova     | INFO    | Nova AI ready
+12:31:28 | nova     | INFO    | User: open file manager
+12:31:28 | nova     | INFO    | Launched file manager (explorer.exe)
+12:31:28 | nova     | INFO    | Command result: 🚀 Opening **file manager**…
+12:31:43 | nova     | INFO    | User: open notepad
+12:31:43 | nova     | INFO    | Launched notepad (notepad.exe)
+12:31:43 | nova     | INFO    | Command result: 🚀 Opening **notepad**…
+12:32:35 | nova     | INFO    | User: open w3 school
+12:32:35 | nova     | INFO    | Scanning Start Menu for w3 school...
+12:32:35 | nova     | INFO    | Command result: 🚀 Opening **w3 school**…
+12:33:24 | nova     | INFO    | User: help
+12:33:24 | nova     | INFO    | AI: Here's what I can do:
+
+🚀 **Open apps** — "open chrome", "open notepad"
+🔍 **Web search** — "search Python tutorials"
+🔊 **Volume** — "volume up", "volume down", "mute"
+📸 **Screenshot** — "take a screenshot"
+💻 **System info** — "system status", "battery"
+⏰ **Time/Date** — "what time is it?"
+📁 **Files** — "list files in Documents"
+
+Just speak or type your command!
+12:33:29 | nova     | INFO    | User: system status
+12:33:30 | nova     | INFO    | Command result: 💻 **Complete System Status**
+──────────────────────
+**CPU**  ░░░░░░░░░░  3.5%
+**RAM**  ████░░░░░░  49.2%  (6.0 / 13.0 GB)
+**Disk** ████████░░  89.3%  (97 / 109 GB)
+**Booted** 🕒 2026-05-09 11:24
+**OS**   🪟 Windows 64-bit
+12:36:10 | nova     | INFO    | Starting Nova AI v1.0.0
+12:36:10 | nova     | INFO    | TTS engine initialized
+12:36:10 | nova     | INFO    | Microphone ready: Microphone Array (Realtek(R) Au
+12:36:10 | nova     | INFO    | Loaded 30 memory entries
+12:36:10 | nova     | INFO    | No OpenAI API key — running in offline mode
+12:36:11 | nova     | INFO    | Wake word detection active ('Hey Nova')
+12:36:11 | nova     | INFO    | Nova AI ready
+12:36:50 | nova     | INFO    | User: increase screen brightness
+12:36:50 | nova     | INFO    | AI: I heard: "increase screen brightness"
+
+I'm currently in offline mode with basic command support. Set your OPENAI_API_KEY environment variable for full conversational AI capabilities.
+
+Type "help" to see what I can do!
+12:37:34 | nova     | INFO    | User: brightness up
+12:37:35 | nova     | INFO    | Command result: ☀️ Brightness increased to 10%.
+12:38:01 | nova     | INFO    | User: down brightness
+12:38:01 | nova     | INFO    | AI: I heard: "down brightness"
+
+I'm currently in offline mode with basic command support. Set your OPENAI_API_KEY environment variable for full conversational AI capabilities.
+
+Type "help" to see what I can do!
+12:38:17 | nova     | INFO    | User: brightness down
+12:38:17 | nova     | INFO    | Command result: 🔅 Brightness decreased to 0%.
+12:38:36 | nova     | INFO    | User: wether in chennai
+12:38:36 | nova     | INFO    | AI: I heard: "wether in chennai"
+
+I'm currently in offline mode with basic command support. Set your OPENAI_API_KEY environment variable for full conversational AI capabilities.
+
+Type "help" to see what I can do!
+12:39:44 | nova     | INFO    | Starting Nova AI v1.0.0
+12:39:44 | nova     | INFO    | TTS engine initialized
+12:39:44 | nova     | INFO    | Microphone ready: Microphone Array (Realtek(R) Au
+12:39:44 | nova     | INFO    | Loaded 36 memory entries
+12:39:44 | nova     | INFO    | No OpenAI API key — running in offline mode
+12:39:45 | nova     | INFO    | Wake word detection active ('Hey Nova')
+12:39:45 | nova     | INFO    | Nova AI ready
+12:40:05 | nova     | INFO    | User: weather in chennai
+12:40:07 | nova     | INFO    | Command result: 🌤️ **Weather for Chennai:**
+Mist 🌡️ +31°C 💧 79% 💨 ←17km/h
+12:40:38 | nova     | INFO    | User: weather in pondicherry
+12:40:39 | nova     | INFO    | Command result: 🌤️ **Weather for Pondicherry:**
+Patchy rain nearby 🌡️ +30°C 💧 68% 💨 ↖11km/h
+12:41:08 | nova     | INFO    | User: open youtube
+12:41:08 | nova     | INFO    | Opened URL: https://youtube.com
+12:41:08 | nova     | INFO    | Command result: 🌐 Opening **https://youtube.com** in your browser…
+12:41:43 | nova     | INFO    | Listening for speech...
+12:41:48 | nova     | INFO    | Mic already listening — ignored
+12:41:53 | nova     | WARNING | Speech error: No speech detected — too short.
+12:42:55 | nova     | INFO    | Starting Nova AI v1.0.0
+12:42:55 | nova     | INFO    | TTS engine initialized
+12:42:55 | nova     | INFO    | Microphone ready: Microphone Array (Realtek(R) Au
+12:42:55 | nova     | INFO    | Loaded 36 memory entries
+12:42:55 | nova     | INFO    | No OpenAI API key — running in offline mode
+12:42:56 | nova     | INFO    | Wake word detection active ('Hey Nova')
+12:42:56 | nova     | INFO    | Nova AI ready
+12:43:07 | nova     | INFO    | User: 10+2
+12:43:07 | nova     | INFO    | AI: I heard: "10+2"
+
+I'm currently in offline mode with basic command support. Set your OPENAI_API_KEY environment variable for full conversational AI capabilities.
+
+Type "help" to see what I can do!
+12:43:33 | nova     | INFO    | User: tell me a joke
+12:43:35 | nova     | INFO    | Command result: 😄 **Joke Time:**
+
+Where do sheep go to get their hair cut?
+
+... The baa-baa shop.!
+12:46:47 | nova     | INFO    | Starting Nova AI v1.0.0
+12:47:57 | nova     | INFO    | Starting Nova AI v1.0.0
+12:47:57 | nova     | INFO    | Microphone ready
+12:47:57 | nova     | INFO    | Loaded 38 memory entries
+12:47:57 | nova     | INFO    | No OpenAI API key — running in offline mode
+12:48:26 | nova     | INFO    | Starting Nova AI v1.0.0
+12:48:26 | nova     | INFO    | Microphone ready
+12:48:26 | nova     | INFO    | Loaded 38 memory entries
+12:48:26 | nova     | INFO    | No OpenAI API key — running in offline mode
+12:48:27 | nova     | INFO    | Nova AI ready
+12:48:44 | nova     | INFO    | User: tell me a joke
+12:48:50 | nova     | INFO    | Command result: 😄 **Joke Time:**
+
+A termite walks into a bar and says...
+
+... 'Where is the bar tended?'!
+12:51:26 | nova     | INFO    | Starting Nova AI v1.0.0
+12:51:26 | nova     | INFO    | Microphone ready
+12:51:26 | nova     | INFO    | Loaded 38 memory entries
+12:51:26 | nova     | INFO    | No OpenAI API key — running in offline mode
+12:51:27 | nova     | INFO    | Nova AI ready
+12:52:13 | nova     | INFO    | User: tell me a joke
+12:52:14 | nova     | INFO    | Command result: 😄 **Joke Time:**
+
+What did the 0 say to the 8?
+
+... Nice belt.!
+12:52:14 | nova     | ERROR   | Playback failed: [Errno 13] Permission denied: 'C:\\Users\\Faster\\Music\\DesktopAssistant\\temp\\tts_output.mp3'
+12:53:33 | nova     | INFO    | Starting Nova AI v1.0.0
+12:53:33 | nova     | INFO    | Native TTS engine initialized
+12:53:33 | nova     | INFO    | Microphone ready
+12:53:33 | nova     | INFO    | Loaded 38 memory entries
+12:53:33 | nova     | INFO    | No OpenAI API key — running in offline mode
+12:53:34 | nova     | INFO    | Nova AI ready
+15:53:59 | nova     | INFO    | Starting Nova AI v1.0.0
+15:54:00 | nova     | INFO    | Native TTS engine initialized
+15:54:00 | nova     | INFO    | Microphone ready
+15:54:00 | nova     | INFO    | Loaded 38 memory entries
+15:54:00 | nova     | INFO    | No OpenAI API key — running in offline mode
+15:54:01 | nova     | INFO    | Nova AI ready
+15:54:14 | nova     | INFO    | User: open WhatsApp
+15:54:14 | nova     | INFO    | Opened URL: https://web.whatsapp.com
+15:54:14 | nova     | INFO    | Command result: 🌐 Opening **https://web.whatsapp.com** in your browser…
+15:54:39 | nova     | INFO    | User: what is time
+15:54:41 | nova     | INFO    | Command result: I had trouble accessing Wikipedia.
+15:55:10 | nova     | INFO    | User: open vs code
+15:55:10 | nova     | INFO    | Launched vs code (code)
+15:55:10 | nova     | INFO    | Command result: 🚀 Opening **vs code**…
+15:59:49 | nova     | INFO    | Starting Nova AI v1.0.0
+15:59:50 | nova     | INFO    | Native TTS engine initialized
+15:59:50 | nova     | INFO    | Microphone ready
+15:59:50 | nova     | INFO    | Loaded 38 memory entries
+15:59:50 | nova     | INFO    | No OpenAI API key — running in offline mode
+15:59:54 | nova     | INFO    | Nova AI ready
+16:00:07 | nova     | INFO    | User: hello what's the weather
+16:00:09 | nova     | INFO    | Command result: 🌤️ **Weather for your location:**
+Light drizzle 🌡️ +27°C 💧 94% 💨 ←11km/h
+16:00:32 | nova     | INFO    | User: open WhatsApp
+16:00:32 | nova     | INFO    | Opened URL: https://web.whatsapp.com
+16:00:32 | nova     | INFO    | Command result: 🌐 Opening **https://web.whatsapp.com** in your browser…
+16:00:58 | nova     | INFO    | User: open Instagram
+16:00:58 | nova     | INFO    | Opened URL: https://instagram.com
+16:00:58 | nova     | INFO    | Command result: 🌐 Opening **https://instagram.com** in your browser…
